@@ -11,7 +11,7 @@
 `object`
 
 ### constructors
-```
+```cpp
 value(type)                         // creates empty, non-initialized value with specific type
 value(bool)                         // creates bool value
 value(int_type)                     // any signed/unsigned integer or float value whose size does not exceed sizeof(int64_t)
