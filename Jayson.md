@@ -47,6 +47,7 @@ value&             operator () (std::string const& key)       // creates new key
 bool               has_key(std::string const& key) const
 void               remove_key(std::string const& key)
 obj_order_t const& object() const                             // returns iteratable key-value pairs
+size_t             size() const                               // returns number of key-value pairs in object
 ```
 ### array access
 ```cpp
@@ -55,6 +56,7 @@ value& operator [] (std::size_t index)             // implicitly converts 'this'
 value&         append(value const& v = value())    // implicitly converts 'this' to array
 value&         append(value&& v)                   // implicitly converts 'this' to array
 array_t const& array() const                       // returns iteratable array of values
+size_t         size() const                        // returns number of elements in array
 ```
 ### parsing
 If parsing error occurs all methods returns false and stores error message in 'errors' if it is not null.
